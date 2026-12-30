@@ -2,7 +2,7 @@
 
 # Hi, I'm 海盗船长暗金 👋
 
-<a href="https://skiptopic.github.io/github-homepage/"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2600&pause=1200&color=00FF41&background=020402&center=true&vCenter=true&width=600&height=64&lines=What+before+After+%3F;Follow+the+white+rabbit.;Hello+Hello+and+Bye;IS+ANYONE+THERE%3F" alt="What before After ? · Follow the white rabbit. · Hello Hello and Bye · IS ANYONE THERE?" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2600&pause=1200&color=00FF41&background=020402&center=true&vCenter=true&width=600&height=64&lines=What+before+After+%3F;Follow+the+white+rabbit.;Hello+Hello+and+Bye;IS+ANYONE+THERE%3F" alt="What before After ? · Follow the white rabbit. · Hello Hello and Bye · IS ANYONE THERE?" />
 
 </div>
 
@@ -93,15 +93,14 @@
 ## Langton's Ant
 
 <p align="center">
-  <a href="https://skiptopic.github.io/github-homepage/"><img src="assets/langton-ant.gif" width="100%" alt="Langton's Ant"></a>
+  <img src="assets/langton-ant.gif" width="100%" alt="Langton's Ant">
 </p>
 
-在贡献热力图上爬行的兰顿蚂蚁：106 × 14 格，5986 步，694 个黑格（GIF 循环播放）。完整交互版（可重播、慢放）→ [H5](https://skiptopic.github.io/github-homepage/)
+在贡献热力图上爬行的兰顿蚂蚁：106 × 14 格，5986 步，694 个黑格（GIF 循环播放）。
 
 ## Find Me
 
 - 个人小站：https://skiptopic.github.io/homepage/
 - B 站：https://space.bilibili.com/400552856
-- 完整动态版主页（H5）：https://skiptopic.github.io/github-homepage/
 
 <p align="center"><sub>编程就是我思故我在</sub></p>
