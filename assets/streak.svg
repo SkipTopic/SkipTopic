@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="152" viewBox="0 0 440 152">
+<rect x="0.5" y="0.5" width="439" height="151" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text x="24" y="36" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#0969da" font-weight="700" text-anchor="start">Contribution Streak</text>
+<text x="24" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a" font-weight="400" text-anchor="start">Total Contributions</text>
+<text x="416" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#1f2328" font-weight="700" text-anchor="end">125</text>
+<text x="24" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a" font-weight="400" text-anchor="start">Current Streak</text>
+<text x="416" y="94" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#1f2328" font-weight="700" text-anchor="end">5 days</text>
+<text x="24" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#57606a" font-weight="400" text-anchor="start">Longest Streak</text>
+<text x="416" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#1f2328" font-weight="700" text-anchor="end">8 days</text>
+</svg>
