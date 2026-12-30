@@ -93,10 +93,10 @@
 ## Langton's Ant
 
 <p align="center">
-  <a href="https://skiptopic.github.io/github-homepage/"><img src="assets/langton-ant.svg" width="100%" alt="Langton's Ant"></a>
+  <a href="https://skiptopic.github.io/github-homepage/"><img src="assets/langton-ant.gif" width="100%" alt="Langton's Ant"></a>
 </p>
 
-在贡献热力图上爬行的兰顿蚂蚁：106 × 14 格，第 5986 步定格，694 个黑格。想看它爬的过程 → [动态版（H5）](https://skiptopic.github.io/github-homepage/)
+在贡献热力图上爬行的兰顿蚂蚁：106 × 14 格，5986 步，694 个黑格（GIF 循环播放）。完整交互版（可重播、慢放）→ [H5](https://skiptopic.github.io/github-homepage/)
 
 ## Find Me
 
